@@ -1,72 +1,53 @@
-# 🍜 Tối Nay Ăn Gì?
+# Dinner Picker Web App
 
-Website vui tươi giúp bạn và người yêu chọn món ăn cho bữa tối!
+Small static web app for choosing a dinner option with random selection, restaurant map links and a responsive interface.
 
-## ✨ Tính năng
+**Repository:** `dinner-picker-web`  
+**Technology:** HTML, CSS, JavaScript; optional local static server  
+**Visibility:** Public  
 
-- 🍽️ Danh sách món ăn với link Google Maps
-- 🎰 Quay random khi "Không biết ăn gì"
-- 💬 Hỏi xác nhận với 2 lựa chọn vui nhộn
-- 📧 Gửi email thông báo khi đồng ý
-- 🎉 Hiệu ứng confetti celebration
-- 📱 Responsive - hoạt động tốt trên điện thoại
+Personal browser utility.
 
-## 🚀 Deploy lên GitHub Pages
+[Original detailed guide](README.vi.md)
 
-### Bước 1: Tạo GitHub Repository
-1. Vào [github.com/new](https://github.com/new)
-2. Đặt tên repo (ví dụ: `toi-nay-an-gi`)
-3. Chọn **Public**
-4. Click **Create repository**
+## Key features
 
-### Bước 2: Push code lên
+- Browse a list of food choices and choose a random option.
+- Interactive confirmation and celebration effects.
+- Responsive static interface and map links; notification option is documented.
+
+## Project workflow
+
+Browse choices → random selection → confirmation/celebration → optional map link.
+
+## Repository structure
+
+| Path | Purpose |
+| --- | --- |
+| [`index.html`](index.html) | Entry page |
+| [`style.css`](style.css) | Responsive styling |
+| [`app.js`](app.js) | Selection logic and configuration |
+
+## Getting started
+
+Use the GitHub **Code** menu to copy the current clone URL, clone the repository, and open its root folder. Follow the environment and project-specific instructions below.
+
+From the repository root, use an isolated development environment and the commands appropriate for your platform.
+
 ```bash
-cd e:\Menu
-git init
-git add .
-git commit -m "🍜 Tối nay ăn gì?"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/toi-nay-an-gi.git
-git push -u origin main
+# Open index.html in a modern browser.
+# Or serve the repository using a local static web server.
+python -m http.server 8000
 ```
 
-### Bước 3: Bật GitHub Pages
-1. Vào **Settings** → **Pages**
-2. Source: chọn **Deploy from a branch**
-3. Branch: chọn **main** / **(root)**
-4. Click **Save**
-5. Chờ 1-2 phút, website sẽ live tại: `https://YOUR_USERNAME.github.io/toi-nay-an-gi/`
+Review notification destinations and remove personal contact details before publishing. Static hosting via GitHub Pages is described in the original guide.
 
-## ✏️ Tùy chỉnh
+## Verification checklist
 
-### Thay đổi danh sách món ăn
-Mở file `app.js`, sửa mảng `FOODS`:
+Open the page at desktop and mobile widths; check random choice, repeat action and map links. Avoid invoking external notification integrations during local testing.
 
-```javascript
-const FOODS = [
-    {
-        name: "Tên món ăn",
-        emoji: "🍜",
-        location: "Tên quán",
-        mapUrl: "https://maps.google.com/?q=Tên+Quán"
-    },
-    // ... thêm món khác
-];
-```
+These are recommended verification steps, not a claim that this README update executed builds, tests or device integration. Record the environment, inputs and observed results before relying on the project.
 
-### Thay đổi email nhận thông báo
-Mở file `app.js`, sửa dòng đầu tiên:
+## License and attribution
 
-```javascript
-const YOUR_EMAIL = "email-cua-ban@gmail.com";
-```
-
-## 📁 Cấu trúc
-
-```
-Menu/
-├── index.html   ← Trang chính
-├── style.css    ← Giao diện & animation
-├── app.js       ← Logic ứng dụng & danh sách món ăn
-└── README.md    ← File này
-```
+No root-level license file was found during this review. Do not assume permission to redistribute; retain original credits and check licenses in nested projects, external libraries and assets.
