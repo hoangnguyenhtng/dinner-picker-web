@@ -1,72 +1,37 @@
-# 🍜 Tối Nay Ăn Gì?
+# What to Eat Tonight?
 
-Website vui tươi giúp bạn và người yêu chọn món ăn cho bữa tối!
+Small static web app for choosing a dinner option with random selection, restaurant map links and a responsive interface.
 
-## ✨ Tính năng
+Personal browser utility.
 
-- 🍽️ Danh sách món ăn với link Google Maps
-- 🎰 Quay random khi "Không biết ăn gì"
-- 💬 Hỏi xác nhận với 2 lựa chọn vui nhộn
-- 📧 Gửi email thông báo khi đồng ý
-- 🎉 Hiệu ứng confetti celebration
-- 📱 Responsive - hoạt động tốt trên điện thoại
+[Original detailed guide](README.vi.md)
 
-## 🚀 Deploy lên GitHub Pages
+## Key features
 
-### Bước 1: Tạo GitHub Repository
-1. Vào [github.com/new](https://github.com/new)
-2. Đặt tên repo (ví dụ: `toi-nay-an-gi`)
-3. Chọn **Public**
-4. Click **Create repository**
+- Browse a list of food choices and choose a random option.
+- Interactive confirmation and celebration effects.
+- Responsive static interface and map links; notification option is documented.
 
-### Bước 2: Push code lên
+## Repository structure
+
+| Path | Purpose |
+| --- | --- |
+| [`index.html`](index.html) | Entry page |
+| [`style.css`](style.css) | Responsive styling |
+| [`app.js`](app.js) | Selection logic and configuration |
+
+## Getting started
+
+From the repository root, use an isolated development environment and the commands appropriate for your platform.
+
 ```bash
-cd e:\Menu
-git init
-git add .
-git commit -m "🍜 Tối nay ăn gì?"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/toi-nay-an-gi.git
-git push -u origin main
+# Open index.html in a modern browser.
+# Or serve the repository using a local static web server.
+python -m http.server 8000
 ```
 
-### Bước 3: Bật GitHub Pages
-1. Vào **Settings** → **Pages**
-2. Source: chọn **Deploy from a branch**
-3. Branch: chọn **main** / **(root)**
-4. Click **Save**
-5. Chờ 1-2 phút, website sẽ live tại: `https://YOUR_USERNAME.github.io/toi-nay-an-gi/`
+Review notification destinations and remove personal contact details before publishing. Static hosting via GitHub Pages is described in the original guide.
 
-## ✏️ Tùy chỉnh
+## Validation and maintenance
 
-### Thay đổi danh sách món ăn
-Mở file `app.js`, sửa mảng `FOODS`:
-
-```javascript
-const FOODS = [
-    {
-        name: "Tên món ăn",
-        emoji: "🍜",
-        location: "Tên quán",
-        mapUrl: "https://maps.google.com/?q=Tên+Quán"
-    },
-    // ... thêm món khác
-];
-```
-
-### Thay đổi email nhận thông báo
-Mở file `app.js`, sửa dòng đầu tiên:
-
-```javascript
-const YOUR_EMAIL = "email-cua-ban@gmail.com";
-```
-
-## 📁 Cấu trúc
-
-```
-Menu/
-├── index.html   ← Trang chính
-├── style.css    ← Giao diện & animation
-├── app.js       ← Logic ứng dụng & danh sách món ăn
-└── README.md    ← File này
-```
+The README describes the existing files and documentation. Runtime behavior, dependencies and deployment readiness need to be verified in the target environment before relying on this project.
